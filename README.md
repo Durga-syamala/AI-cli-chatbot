@@ -112,4 +112,4 @@ You can then start interacting with the chatbot directly through your terminal.
 
 ---
 
-**Built with Python ❤️ and powered by Multiple LLMs.**
+
