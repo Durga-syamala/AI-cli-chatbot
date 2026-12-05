@@ -57,7 +57,8 @@ def main():
         max_tokens=max_tokens
     )
 
-    bot = Chatbot(provider)
+    # Pass usage tracker to chatbot
+    bot = Chatbot(provider, tracker)
 
     console.print("\n[green]Chat started![/green]")
     console.print(
@@ -91,7 +92,9 @@ def main():
         try:
             console.print("\n[bold green]AI[/bold green]: ")
             bot.ask(question)
-            tracker.record()
+
+            # Do not call tracker.record() here.
+            # Chatbot already records token usage.
 
         except Exception as error:
             console.print(f"[red]Error: {error}[/red]")
